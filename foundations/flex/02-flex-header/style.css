@@ -1,4 +1,4 @@
-.header  {
+.header {
   font-family: monospace;
   background: papayawhip;
 }
@@ -22,4 +22,16 @@ a {
   padding: 8px;
   /* this removes the line under the links */
   text-decoration: none;
+}
+.header,
+div ul {
+  display: flex;
+  align-items: center;
+}
+.header {
+  justify-content: space-between;
+}
+
+div ul {
+  padding: 1em;
 }
